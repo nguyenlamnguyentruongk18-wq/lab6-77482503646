@@ -12,30 +12,30 @@ Ho ten: Nguyễn Lâm Nguyên Trường  MSSV: 77482503646
 
 ## Buoc 3 - Chay flow
 
-- Ten thu muc run:
-- Thoi gian chay (phut):
-- Flow ket thuc voi dong nao:
+- Ten thu muc run: RUN_2026-12-19_09-15-25
+- Thoi gian chay (phut): ~1.57 phut (0:01:34)
+- Flow ket thuc voi dong nao: Flow complete. (Classic - Stage 78 - Report Manufacturability, 78/78)
 
 ## Buoc 4 - Tong hop va timing (CLOCK_PERIOD = 20 ns)
 
 | Chi so | Gia tri |
 |---|---|
-| So cell (instance count) | |
-| Dien tich cell (um^2) | |
-| Dien tich die (um^2) | |
-| Setup worst slack (ns) | |
-| Hold worst slack (ns) | |
-| So vi pham setup / hold | |
+| So cell (instance count) | 735 |
+| Dien tich cell (um^2) | 5793.06 |
+| Dien tich die (um^2) | 14202.6 |
+| Setup worst slack (ns) | 13.2830 |
+| Hold worst slack (ns) | 0.1033 |
+| So vi pham setup / hold | 0 / 0 |
 
-Thu chu ky ngan (CLOCK_PERIOD = .... ns):
+Thu chu ky ngan (CLOCK_PERIOD = 5 ns):
 
 | Chi so | Gia tri |
 |---|---|
-| Setup worst slack (ns) | |
-| So vi pham setup | |
-| Goc PVT xau nhat (setup) | |
+| Setup worst slack (ns) | -0.6348 |
+| So vi pham setup | 27 (nom_ss: 9, min_ss: 8, max_ss: 10) |
+| Goc PVT xau nhat (setup) | max_ss_100C_1v60 |
 
-- Tan so toi da uoc luong (MHz):
+- Tan so toi da uoc luong (MHz): 177.5 MHz (tu lan chay 5 ns: T_min = 5 - (-0.6348) = 5.6348 ns; uoc luong tu lan chay 20 ns la 148.9 MHz)
 
 ## Buoc 5 - Layout
 
