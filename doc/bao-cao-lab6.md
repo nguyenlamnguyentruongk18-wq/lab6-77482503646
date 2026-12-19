@@ -44,7 +44,7 @@ Thu chu ky ngan (CLOCK_PERIOD = 5 ns):
 
 ## Buoc 6 - DRC va LVS
 
-- So loi DRC Magic:
-- So loi DRC KLayout:
-- Dong ket luan cua Netgen LVS:
-- So vi pham antenna:
+- So loi DRC Magic: 0 (magic__illegal_overlap__count: 0)
+- So loi DRC kLayout: 0
+- Dong ket luan cua Netgen LVS: Final result: Circuits match uniquely. (design__lvs_error__count: 0)
+- So vi pham antenna: 0 (antenna__violating__nets: 0, antenna__violating__pins: 0)
