@@ -39,8 +39,8 @@ Thu chu ky ngan (CLOCK_PERIOD = 5 ns):
 
 ## Buoc 5 - Layout
 
-- Kich thuoc die (um x um):
-- Mo ta ngan: cell dat o dau, duong nguon, cay clock:
+- Kich thuoc die (um x um): 113.935 x 124.655 (dien tich 14202.6 um^2; core: 102.58 x 100.64 um)
+- Mo ta ngan: cell dat o dau, duong nguon, cay clock: 735 standard cell (cung 712 fill cell) dat thanh cac hang ngang trong vung core tu (5.52, 10.88) den (108.1, 111.52) um, chua le xung quanh cho chan IO; luoi nguon VPWR/VGND, day tin hieu va cay clock (co cac nhanh leaf_clk) di o cac lop kim loai phia tren.
 
 ## Buoc 6 - DRC va LVS
 
